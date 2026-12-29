@@ -2,6 +2,8 @@ packages:
   - "packages/*"
   - "apps/*"
   - "tooling"
+overrides:
+  domutils: "^4.1.2"
 allowBuilds:
   esbuild: true
   sharp: true
